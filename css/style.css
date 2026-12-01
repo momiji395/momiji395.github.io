@@ -1861,3 +1861,9 @@ hr {
   font-size: 13px;
   text-align: center;
 }
+
+/* AI自我探索研究彈窗：英文小標題改用無襯線字體 */
+#\39-modal-uiux .uiux_text h4 {
+  font-family: "Quicksand", Arial, 'Noto Sans TC', sans-serif;
+  font-weight: 700;
+}

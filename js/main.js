@@ -301,9 +301,10 @@
 
 
 		mobileMenuOutsideClick();
-		sliderMain();
-		stickyFunction();
-		owlCrouselFeatureSlide();
+		// 頁面沒有輪播與 sticky 元件，相關外掛也未載入，呼叫會報錯，故停用
+		// sliderMain();
+		// stickyFunction();
+		// owlCrouselFeatureSlide();
 	});
 
 

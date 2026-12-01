@@ -16,7 +16,7 @@ $( document ).ready(function () {
     });
 $( document ).ready(function () {
         $(".moreBox2").slice(0, 6).show();
-        if ($(".blogBox2:hidden").length != 0) {
+        if ($(".moreBox2:hidden").length != 0) {
             $("#loadMore2").show();
         }       
         $("#loadMore2").on('click', function (e) {
@@ -29,7 +29,7 @@ $( document ).ready(function () {
     });
 $( document ).ready(function () {
         $(".moreBox3").slice(0, 6).show();
-        if ($(".blogBox3:hidden").length != 0) {
+        if ($(".moreBox3:hidden").length != 0) {
             $("#loadMore3").show();
         }       
         $("#loadMore3").on('click', function (e) {
